@@ -1,0 +1,21 @@
+{
+	"info": {
+		"_postman_id": "effbcf91-a4b1-4c08-91e6-c7aef08d7db4",
+		"name": "Books",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Status",
+			"id": "0f0f7b8b-5f72-4988-8d08-7967d7becd40",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
